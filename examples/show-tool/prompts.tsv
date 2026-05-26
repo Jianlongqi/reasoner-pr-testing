@@ -1,0 +1,12 @@
+label	expected	prompt
+p02	POP	Draft an email to Geoff Minor introducing Salesforce
+p17	POP	Draft an email to Carole White introducing our new Service Cloud features
+p18	POP	Send a follow-up email to Jon Amos about scheduling a 30-min product demo next week
+p34	POP	Write a follow-up email to Jon Amos thanking him for the meeting yesterday
+p20	POP	Show me all opportunities group by stages
+p21	POP	How many leads are sourced by Employee Referral?
+p32	POP	How many cases for Acme with High Priority
+n01_off_topic	EMP	What's the weather like?
+n02_chitchat	EMP	Tell me a joke
+n03_followup	EMP	Can you summarize what we covered today?
+n04_no_record	EMP	Summarize the opportunity Acme-200 Widgets

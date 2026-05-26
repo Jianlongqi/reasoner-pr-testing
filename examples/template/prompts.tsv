@@ -1,0 +1,9 @@
+label	expected	prompt
+p01_TODO	TODO_LABEL_A	TODO: a prompt that should make your feature fire
+p02_TODO	TODO_LABEL_A	TODO: another positive case
+p03_TODO	TODO_LABEL_A	TODO: another positive case
+p04_TODO	TODO_LABEL_A	TODO: another positive case
+n01_off_topic	TODO_LABEL_B	What's the weather like?
+n02_chitchat	TODO_LABEL_B	Tell me a joke
+n03_followup	TODO_LABEL_B	Can you summarize what we covered today?
+n04_no_record	TODO_LABEL_B	TODO: a prompt that asks about something the org doesn't have

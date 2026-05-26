@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+*.log
+
+# Results
+results/
+*.tsv
+!prompts.tsv
+!examples/*/prompts.tsv
+
+# Virtual environments
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Local test files
+tmp/
+scratch/
